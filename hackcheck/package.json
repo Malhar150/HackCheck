@@ -1,0 +1,17 @@
+{
+  "name": "hackcheck",
+  "version": "0.5.0",
+  "description": "Multi-agent AI panel that pre-judges hackathon ideas, running locally with Ollama",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

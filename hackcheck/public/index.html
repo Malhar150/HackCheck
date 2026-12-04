@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HackCheck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>HackCheck</h1>
+    <p>Get your hackathon idea judged before the real judges see it.</p>
+  </header>
+
+  <main>
+    <div>
+      <form id="form">
+        <div class="field">
+          <label for="problem">Problem statement</label>
+          <textarea id="problem" rows="4" placeholder="Paste the official problem statement"></textarea>
+        </div>
+        <div class="field">
+          <label for="idea">Your idea</label>
+          <textarea id="idea" rows="6" placeholder="What are you building, and how does it solve the problem?"></textarea>
+        </div>
+        <div class="row field">
+          <div>
+            <label for="skills">Team skills <span class="hint">(optional)</span></label>
+            <input id="skills" placeholder="React, Node.js, Python, ML" />
+          </div>
+          <div>
+            <label for="duration">Hackathon length <span class="hint">(optional)</span></label>
+            <input id="duration" placeholder="36 hours" />
+          </div>
+        </div>
+        <button id="submit" type="submit">Check my idea</button>
+      </form>
+
+      <section class="result past" aria-labelledby="past-title">
+        <h2 class="panel-title" id="past-title">Past checks</h2>
+        <ul id="past-list"></ul>
+      </section>
+    </div>
+
+    <div class="stack" id="output" aria-live="polite">
+      <section class="result">
+        <p class="empty">Your review will appear here.</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
